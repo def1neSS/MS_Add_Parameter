@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MS Add Parameter", "MS Add Parameter\MS Add Parameter.csproj", "{935F0D2F-140B-42EB-9AD0-1ADB3E6E8082}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Installer AddParameterPlugin", "Installer AddParameterPlugin\Installer AddParameterPlugin.csproj", "{D6965496-F44B-4E49-910D-66DDFEE46E86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{935F0D2F-140B-42EB-9AD0-1ADB3E6E8082}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{935F0D2F-140B-42EB-9AD0-1ADB3E6E8082}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{935F0D2F-140B-42EB-9AD0-1ADB3E6E8082}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{935F0D2F-140B-42EB-9AD0-1ADB3E6E8082}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6965496-F44B-4E49-910D-66DDFEE46E86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6965496-F44B-4E49-910D-66DDFEE46E86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6965496-F44B-4E49-910D-66DDFEE46E86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6965496-F44B-4E49-910D-66DDFEE46E86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54AC68B6-2096-4899-9EBE-C2361BE75F8D}
+	EndGlobalSection
+EndGlobal

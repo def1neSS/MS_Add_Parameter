@@ -1,0 +1,17 @@
+{
+  "profiles": {
+    "MS Add Parameter": {
+      "commandName": "Project"
+    },
+    "MS": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Nanosoft\\nanoCAD x64 24.0\\nCad.exe",
+      "commandLineArgs": "-g \"C:\\Program Files\\CSoft\\Model Studio CS\\NANOPIPING\\Pipe24.package\" -r Pipe -g \"C:\\Users\\Кирилл\\source\\repos\\MS Add Parameter\\MS Add Parameter\\bin\\Debug\\net6.0-windows\\MS Add Parameter.dll\""
+    },
+    "nCAD": {
+      "commandName": "Executable",
+      "executablePath": "C:\\Program Files\\Nanosoft\\nanoCAD x64 24.0\\nCad.exe",
+      "commandLineArgs": "-g \"C:\\Users\\Кирилл\\source\\repos\\MS Add Parameter\\MS Add Parameter\\bin\\Debug\\net6.0-windows\\MS Add Parameter.dll\""
+    }
+  }
+}
